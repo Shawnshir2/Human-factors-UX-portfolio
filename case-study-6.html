@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Evaluating 3D Holographic Interfaces | Dr. Shayan Shirshekar</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: #f5f7fa; color: #172033; line-height: 1.6; }
+.hero { background: #14213d; color: white; padding: 45px 20px; }
+.hero-content { max-width: 900px; margin: auto; }
+.back { color: #d9e2f2; text-decoration: none; font-size: 14px; }
+.back:hover { color: white; }
+.hero h1 { font-size: 38px; margin: 25px 0 8px; }
+.subtitle { color: #d9e2f2; font-size: 17px; max-width: 800px; }
+.container { max-width: 900px; margin: auto; padding: 50px 25px; }
+.intro, .section { background: white; padding: 28px 30px; border-radius: 10px; box-shadow: 0 5px 18px rgba(0,0,0,0.05); margin-bottom: 22px; }
+.intro h2, .section h2 { margin-top: 0; font-size: 22px; color: #172033; }
+.intro h2 { font-size: 24px; }
+.section h3 { font-size: 17px; margin-bottom: 6px; }
+.section p, .intro p { color: #526174; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; margin-bottom: 25px; }
+.stat { background: #edf3ff; padding: 20px; text-align: center; border-radius: 8px; }
+.stat strong { display: block; font-size: 23px; color: #2f6fda; }
+.stat span { font-size: 13px; color: #526174; }
+.process { display: flex; align-items: center; justify-content: center; gap: 8px; flex-wrap: wrap; margin: 20px 0; }
+.step { background: #edf3ff; color: #2455a4; padding: 10px 14px; border-radius: 6px; font-size: 13px; font-weight: bold; }
+.arrow { color: #2f6fda; font-weight: bold; }
+.tags { margin-top: 15px; }
+.tag { display: inline-block; background: #edf3ff; color: #2f6fda; padding: 5px 9px; border-radius: 4px; font-size: 12px; margin: 3px; }
+.highlight { border-left: 4px solid #2f6fda; padding-left: 18px; margin-top: 15px; }
+.highlight p { margin: 0; color: #172033; font-weight: 600; }
+ul { color: #526174; padding-left: 22px; }
+li { margin-bottom: 7px; }
+.comparison { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 14px; }
+.comparison th, .comparison td { padding: 11px 12px; border-bottom: 1px solid #e5eaf1; text-align: left; }
+.comparison th { color: #172033; background: #f5f7fa; }
+.comparison td:nth-child(2), .comparison td:nth-child(3) { text-align: center; font-variant-numeric: tabular-nums; }
+.note { font-size: 13px; color: #718096 !important; }
+.bar-row { display: grid; grid-template-columns: 190px 1fr 42px; gap: 10px; align-items: center; margin: 12px 0; font-size: 13px; color: #526174; }
+.bar-track { height: 12px; background: #e9edf3; border-radius: 10px; overflow: hidden; }
+.bar-fill { height: 100%; background: #2f6fda; border-radius: 10px; }
+.nav { display: flex; justify-content: space-between; gap: 15px; margin-top: 35px; }
+.nav a { background: #2f6fda; color: white; padding: 11px 18px; border-radius: 6px; text-decoration: none; font-weight: bold; font-size: 13px; }
+.nav a.secondary { background: #e9edf3; color: #172033; }
+footer { text-align: center; padding: 30px; color: #718096; font-size: 13px; }
+@media (max-width: 700px) {
+ .stats { grid-template-columns: 1fr; }
+ .hero h1 { font-size: 30px; }
+ .nav { flex-direction: column; }
+ .nav a { text-align: center; }
+ .bar-row { grid-template-columns: 1fr 2fr 36px; }
+ .comparison { font-size: 12px; }
+ .comparison th, .comparison td { padding: 8px 5px; }
+}
+</style>
+</head>
+<body>
+<section class="hero"><div class="hero-content">
+<a class="back" href="index.html">← Back to Research Portfolio</a>
+<h1>Evaluating 3D Holographic Interfaces</h1>
+<div class="subtitle">A human-factors comparison of a conventional 2D display and a 3D holographic interface for operational decision-making</div>
+</div></section>
+<main class="container">
+<section class="intro">
+<h2>The Research Question</h2>
+<p>How does a 3D holographic display compare with a conventional 2D display when users evaluate operationally relevant terrain and make decisions about parachute drop-zone suitability?</p>
+<div class="tags"><span class="tag">Human Factors</span><span class="tag">Experimental Design</span><span class="tag">3D Visualization</span><span class="tag">Decision-Making</span><span class="tag">NASA-TLX</span></div>
+</section>
+<section class="stats">
+<div class="stat"><strong>2</strong><span>Display conditions: 2D and holographic</span></div>
+<div class="stat"><strong>Within-subjects</strong><span>Counterbalanced study design</span></div>
+<div class="stat"><strong>NASA-TLX</strong><span>Subjective workload measure</span></div>
+</section>
+<section class="section">
+<h2>Context</h2>
+<p>In collaboration with Avalon Holographics, this project evaluated whether a 3D holographic interface offered advantages over a traditional 2D display for a realistic operational decision-making task. The study focused on how users interpreted spatial information and judged the suitability of potential parachute drop zones and available approaches.</p>
+<p>The operational scenarios were developed in collaboration with a former military subject matter expert to make the task context realistic and meaningful. The evaluation considered users' perceptions of decision-making, visual detail, confidence, experience, and workload rather than treating display preference as the only measure of success.</p>
+</section>
+<section class="section">
+<h2>Study Design</h2>
+<div class="process">
+<span class="step">Scenario development</span><span class="arrow">→</span>
+<span class="step">2D display task</span><span class="arrow">→</span>
+<span class="step">Holographic task</span><span class="arrow">→</span>
+<span class="step">User evaluation</span><span class="arrow">→</span>
+<span class="step">Statistical analysis</span>
+</div>
+<p>A within-subjects design was used: participants completed tasks using both display configurations. The order of display presentation was counterbalanced to reduce the influence of order effects. Participants evaluated parachute drop-zone scenarios, including the suitability of landing locations and available approaches.</p>
+<p>Measures addressed perceived ease of decision-making, visual detail, confidence, overall user experience, and mental workload. NASA Task Load Index (NASA-TLX) was used to assess subjective workload.</p>
+</section>
+<section class="section">
+<h2>My Role</h2>
+<ul>
+<li>Developed the experimental methodology and within-subjects study design.</li>
+<li>Collaborated with a former military subject matter expert to develop realistic operational scenarios.</li>
+<li>Helped translate operational decision requirements into participant tasks involving drop-zone and approach suitability.</li>
+<li>Designed the counterbalancing approach to account for potential order effects.</li>
+<li>Evaluated subjective decision-making, visual detail, confidence, user experience, and workload.</li>
+<li>Conducted statistical analyses comparing responses across the two display conditions.</li>
+</ul>
+</section>
+<section class="section">
+<h2>Selected Descriptive Findings</h2>
+<p>For the parachute drop-zone task, participants' mean ratings were higher for the holographic display than for the 2D display across the four reported evaluation items. The values below are descriptive means from the project analysis document.</p>
+<table class="comparison">
+<thead><tr><th>Evaluation item</th><th>2D mean</th><th>Holographic mean</th></tr></thead>
+<tbody>
+<tr><td>Ease of deciding whether the landing spot was suitable</td><td>4.94</td><td>5.94</td></tr>
+<tr><td>Ease of deciding whether approaches were suitable</td><td>4.78</td><td>5.89</td></tr>
+<tr><td>Sufficiency of visual detail</td><td>4.33</td><td>5.83</td></tr>
+<tr><td>Overall experience</td><td>5.11</td><td>5.89</td></tr>
+<tr><td>Ease of selecting the most suitable alternate drop zone</td><td>4.22</td><td>4.67</td></tr>
+</tbody>
+</table>
+<p class="note">These are descriptive means, not evidence by themselves of statistically significant condition differences. The available summary does not specify the response scale endpoints, sample size, test statistics, confidence intervals, or p-values; those details should be added only after checking the full analysis/report.</p>
+<h3>Direct comparison ratings</h3>
+<p>On a separate 2D-versus-holographic comparison form, participants somewhat agreed that the holographic display made it easier to judge landing-spot suitability (M = 5.22), made approach suitability easier to evaluate (M = 5.56), increased confidence in task performance (M = 5.22), and was preferable for the task (M = 5.44).</p>
+</section>
+<section class="section">
+<h2>The Human Factors Trade-Off</h2>
+<div class="highlight"><p>A display can improve perceived access to spatial detail and support decision-making while still imposing additional cognitive demands.</p></div>
+<p>One important consideration in the project was the possibility that workload could increase with the 3D display. This raises a central human-factors question: does adding dimensionality and richer visual information improve users' ability to interpret a situation, or does it also increase the effort required to process that information?</p>
+<p>The NASA-TLX assessment was included to examine workload alongside perceived ease, confidence, and user experience. The workload results should be interpreted from the complete analysis before making a directional or statistical claim about whether workload was higher in either condition.</p>
+</section>
+<section class="section">
+<h2>Why It Matters</h2>
+<p>The project illustrates why evaluating advanced visualization technologies requires more than asking which interface users prefer. A useful human-factors evaluation considers multiple dimensions of the interaction, including perceived decision support, visual information, confidence, experience, and mental workload.</p>
+<p>For operational interfaces, richer visualization may offer meaningful benefits, but those benefits need to be considered alongside the cognitive demands placed on the user. The study demonstrates the value of controlled comparative testing and realistic task scenarios when evaluating emerging display technologies.</p>
+</section>
+<section class="section">
+<h2>Methods &amp; Areas of Expertise</h2>
+<div class="tags">
+<span class="tag">Within-Subjects Design</span><span class="tag">Counterbalancing</span><span class="tag">Scenario Development</span><span class="tag">Subject Matter Expert Collaboration</span><span class="tag">NASA-TLX</span><span class="tag">Quantitative Analysis</span><span class="tag">Usability Evaluation</span><span class="tag">3D Visualization</span>
+</div>
+</section>
+<div class="nav">
+<a class="secondary" href="index.html">← Back to Portfolio</a>
+<a href="case-study-1.html">View First Case Study →</a>
+</div>
+</main>
+<footer>© 2026 Dr. Shayan Shirshekar</footer>
+</body>
+</html>
